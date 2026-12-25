@@ -2,7 +2,7 @@
 
 **Ask before you pay.** A voice money companion for people with uneven daily income, built with Sarvam AI.
 
-_Status: in development for the Sarvam Year-End Hackathon (Save More Money track). The features below are planned, not yet built._
+_Status: in development for the Sarvam Year-End Hackathon (Save More Money track). The features below are planned, currently inbuild.
 
 ## What it will do
 
@@ -26,6 +26,3 @@ Ask "Can I buy this?" in your own language. PayPause answers before you spend: y
 | No selling | No investment, insurance or loan suggestions |
 | Not advice | Informational support only, for adults |
 
-## Setup
-
-Setup steps will be added with the first working code. Never commit API keys; keep them in a local `.env` file.
